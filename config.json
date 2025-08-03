@@ -1,0 +1,14 @@
+{
+  "encryptionRules": {
+    "ع": "3",
+    "س": "$"
+  },
+  "interfaceConfig": {
+    "title": "التست فقط",
+    "description": "التست فقط لمحمد",
+    "color": "375EBF",
+    "imageURL": "https://cdn.discordapp.com/ephemeral-attachments/1401668379148025934/1401681400327049226/NMcVChTo.webp?ex=68912907&is=688fd787&hm=53ad913fb3b5f344a9b20718e4375068ffd37337201582c51dbfe282a8bf590f&",
+    "buttonText": "تشفير رسالة",
+    "buttonEmoji": "<:ZRF_PIN:1401680365026021496>"
+  }
+}
